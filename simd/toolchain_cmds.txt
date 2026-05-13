@@ -1,0 +1,3 @@
+rustup upgrade -- nightly
+
+rustup default nightly
